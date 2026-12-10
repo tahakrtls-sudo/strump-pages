@@ -141,7 +141,7 @@
   </p>
 
   <div class="meta">
-    <span><b>Son güncelleme:</b> 8 Aralık 2026</span>
+    <span><b>Son güncelleme:</b> 10 Aralık 2026</span>
     <span><b>Veri sorumlusu:</b> Taha Kurtuluş (Strump), gerçek kişi</span>
     <span><b>İletişim:</b> strumprun@gmail.com</span>
   </div>
@@ -175,6 +175,15 @@
       bize düz metin ulaşmaz), kullanıcı adı, isteğe bağlı ad, biyografi, profil
       fotoğrafı bağlantısı ve şehir; uygulama dili ve saat dilimi gibi tercihler.
     </p>
+    <p>
+      <strong>Apple veya Google ile giriş.</strong> Bu yollardan biriyle girersen
+      şifre tutulmaz; Apple veya Google'dan yalnız <strong>adın ve e-posta
+      adresin</strong> gelir. Apple'da "E-postamı Gizle"yi seçersen gerçek adresin
+      yerine Apple'ın yönlendirme adresi gelir. Apple ile girişte, hesabını
+      sildiğinde Apple bağlantısını da iptal edebilmek için Apple'ın verdiği bir
+      yenileme anahtarı sunucuda, uygulamanın erişemediği bir tabloda saklanır ve
+      hesap silinince silinir.
+    </p>
 
     <h3>Konum ve koşu verisi</h3>
     <p>
@@ -197,15 +206,21 @@
       <li>Kilo ve boy yalnız sen girersen kaydedilir ve kalori hesabında kullanılır.</li>
       <li>Aktardığın antrenmanlar koşu geçmişine eklenir; sağlık senkronu açıksa tamamladığın koşular Apple Health'e yazılır.</li>
       <li>Nabız yalnız koşu ekranında gösterilir; <strong>sunucuya gönderilmez, saklanmaz.</strong></li>
-      <li>Rızanı Ayarlar → Gizlilik ve Veri → Sağlık verisi onayı bölümünden her an geri alabilirsin; geri alınca kilo ve boy bilgin silinir.</li>
+      <li>Rızanı Ayarlar → Apple Sağlık (Android'de Sağlık) → Sağlık verisi onayı bölümünden her an geri alabilirsin; geri alınca kilo ve boy bilgin silinir.</li>
     </ul>
 
     <h3>Fotoğraflar</h3>
     <p>
-      Bir koşuya fotoğraf eklersen, yükleme öncesinde cihazında fotoğrafın EXIF
-      koordinatları yalnız harita pini üretmek için okunur (gizlilik bölgenin
-      içindeyse pin oluşturulmaz) ve ardından fotoğrafın <strong>tüm EXIF meta
-      verisi cihazında silinerek</strong> sunucudaki özel (private) klasörüne yüklenir.
+      <strong>Profil fotoğrafı</strong> isteğe bağlıdır. Seçtiğin fotoğraf
+      cihazında kare kırpılıp 512 piksele küçültülür ve yeniden kodlanır; bu
+      sırada konum dahil <strong>tüm meta verisi silinir</strong>. Fotoğraf,
+      profilinde, yorumlarında ve kulüp listelerinde diğer kullanıcılara
+      görünebilsin diye herkese açık bir klasörde tutulur; yalnız sen
+      değiştirebilir veya kaldırabilirsin.
+    </p>
+    <p>
+      Paylaşım posteri için galeriden seçtiğin fotoğraflar yalnız cihazında
+      kullanılır, sunucuya yüklenmez.
     </p>
 
     <h3>Sosyal etkileşim</h3>
@@ -230,7 +245,7 @@
         <thead><tr><th>Amaç</th><th>Veri</th><th>Hukuki sebep</th></tr></thead>
         <tbody>
           <tr><td>Hesap açmak ve sürdürmek</td><td>Hesap, profil</td><td>Sözleşmenin kurulması ve ifası (KVKK m.5/2-c)</td></tr>
-          <tr><td>Koşuyu kaydetmek, geçmiş ve istatistik göstermek, rota çizmek</td><td>Konum, rota, süre, tempo, adım, kalori, fotoğraf, hava</td><td>Sözleşmenin ifası (m.5/2-c)</td></tr>
+          <tr><td>Koşuyu kaydetmek, geçmiş ve istatistik göstermek, rota çizmek</td><td>Konum, rota, süre, tempo, adım, kalori, hava</td><td>Sözleşmenin ifası (m.5/2-c)</td></tr>
           <tr><td>Takip, kudos, yorum, kulüp, yarışma gibi sosyal özellikler</td><td>Sosyal etkileşim</td><td>Sözleşmenin ifası (m.5/2-c)</td></tr>
           <tr><td>Bildirim göndermek</td><td>Cihaz anahtarı, tercihler</td><td>Sözleşmenin ifası (m.5/2-c); tercihlerinden kapatabilirsin</td></tr>
           <tr><td>Güvenlik, kötüye kullanım ve şikâyet yönetimi, hız sınırı</td><td>Hesap, şikâyet, kullanım kayıtları</td><td>Meşru menfaat (m.5/2-f); hukuki yükümlülük (m.5/2-ç)</td></tr>
@@ -251,8 +266,7 @@
       <li>
         <strong>Gizlilik bölgeleri.</strong> Ev ya da iş adresinin çevresine bir
         yarıçap tanımlarsan, o alana giren rota noktaları <strong>kaydedilmeden
-        önce kırpılır</strong>; sunucuya hiç gitmez. Fotoğraf işaretçileri de aynı
-        şekilde ayıklanır.
+        önce kırpılır</strong>; sunucuya hiç gitmez.
       </li>
       <li>
         <strong>Gizli hesap.</strong> Açtığında aktiviteleri yalnız sana görünür ve
@@ -295,6 +309,12 @@
             <td>Apple (APNs) / Google (FCM)</td>
             <td>Bildirimin cihazına ulaştırılması</td>
             <td>Expo üzerinden bildirim içeriği (isim içermez) ve cihaz anahtarı</td>
+            <td>ABD</td>
+          </tr>
+          <tr>
+            <td>Apple (Apple ile Giriş) / Google (Google ile Giriş)</td>
+            <td>Bu yolla girmeyi seçersen kimliğini doğrulamak</td>
+            <td>Giriş anında bu şirketler bize adını ve e-postanı iletir; onlara koşu, konum veya sağlık verin gitmez.</td>
             <td>ABD</td>
           </tr>
           <tr>
@@ -390,7 +410,8 @@
     <h2>Veri güvenliği</h2>
     <p>
       Bağlantılar şifrelidir; veri tabanında satır bazlı yetkilendirme (RLS) vardır;
-      fotoğraflar özel klasörde tutulur ve EXIF verisinden arındırılır. Yine de hiçbir
+      profil fotoğrafları yüklenmeden önce meta verisinden arındırılır ve klasörüne
+      yalnız sahibi yazabilir. Yine de hiçbir
       sistem tam güvenli değildir; bir ihlal olursa yasal süreler içinde sana ve
       Kurum'a bildiririz.
     </p>
